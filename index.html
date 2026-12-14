@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Creative World Studio | Design, Video, Web and AI Agency</title>
+<meta name="description" content="Creative World Studio is a full service agency for logo, branding, packaging, 3D mockups, video editing, web design, AI automation, SEO and digital marketing.">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="topbar">Welcome to Creative World Studio. Custom design, ready-made templates and AI solutions for your brand.</div>
+
+<header>
+  <div class="container nav">
+    <div class="brand">Creative World<span> Studio</span></div>
+    <ul class="menu">
+      <li><a href="#services">Services</a></li>
+      <li><a href="#templates">Templates</a></li>
+      <li><a href="#portfolio">Portfolio</a></li>
+      <li><a href="#videos">Videos</a></li>
+      <li><a href="#team">Team</a></li>
+      <li><a href="#pricing">Pricing</a></li>
+      <li><a href="#payment">Payment</a></li>
+    </ul>
+    <a href="#contact" class="btn btn-dark">Hire Us</a>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="container hero-inner">
+    <span class="pill">Design, Video, Web and AI under one roof</span>
+    <h1>Everything your brand needs, <em>beautifully</em> made.</h1>
+    <p>A team of 15+ creatives delivering logos, packaging, videos, websites, marketing and AI automation for brands around the world.</p>
+    <div class="search">
+      <input type="text" id="q" placeholder="Search templates, for example logo, packaging, mockup...">
+      <button class="btn btn-dark" onclick="doSearch()">Search</button>
+    </div>
+    <div class="tags">
+      <span>Popular:</span>
+      <a href="#templates">Logo</a><a href="#templates">Packaging</a><a href="#templates">3D Mockup</a><a href="#templates">Social Media</a>
+    </div>
+    <div class="stats">
+      <div><h3>15+</h3><p>Team Members</p></div>
+      <div><h3>13</h3><p>Services</p></div>
+      <div><h3>500+</h3><p>Projects Delivered</p></div>
+      <div><h3>24/7</h3><p>Client Support</p></div>
+    </div>
+  </div>
+</div>
+
+<section id="services">
+  <div class="container">
+    <div class="head"><small>What we do</small><h2>Our Services</h2><p>Thirteen services in four groups, everything from first sketch to final launch.</p></div>
+    <div class="cats">
+      <div class="cat"><div class="ic">✦</div><span class="group">Design and Branding</span><h3>Logo Design</h3><p>Memorable logos that work from tiny icons to giant signboards.</p></div>
+      <div class="cat"><div class="ic">◆</div><span class="group">Design and Branding</span><h3>Branding</h3><p>Colors, type and brand guidelines that give you one clear voice.</p></div>
+      <div class="cat"><div class="ic">▣</div><span class="group">Design and Branding</span><h3>Product Packaging</h3><p>Box, pouch and bottle designs that win the shelf.</p></div>
+      <div class="cat"><div class="ic">❖</div><span class="group">Design and Branding</span><h3>Label Design</h3><p>Print-ready labels for food, cosmetics and more.</p></div>
+      <div class="cat"><div class="ic">◎</div><span class="group">Video and 3D</span><h3>3D Mockup Design</h3><p>Realistic 3D mockups that show your product before it is made.</p></div>
+      <div class="cat"><div class="ic">▶</div><span class="group">Video and 3D</span><h3>Video Editing</h3><p>Reels, ads and brand videos edited to hold attention.</p></div>
+      <div class="cat"><div class="ic">▭</div><span class="group">Web and AI</span><h3>Web Design</h3><p>Fast, modern websites that look great on every device.</p></div>
+      <div class="cat"><div class="ic">⚙</div><span class="group">Web and AI</span><h3>AI Automation</h3><p>Automate repeat work and save hours every single week.</p></div>
+      <div class="cat"><div class="ic">✹</div><span class="group">Web and AI</span><h3>AI Agents</h3><p>Smart AI agents that answer customers and handle tasks for you.</p></div>
+      <div class="cat"><div class="ic">♥</div><span class="group">Marketing and Sales</span><h3>Social Media Management</h3><p>Planning, posting and growing your brand on social platforms.</p></div>
+      <div class="cat"><div class="ic">⌕</div><span class="group">Marketing and Sales</span><h3>SEO</h3><p>Get found on Google with smart on-page and content SEO.</p></div>
+      <div class="cat"><div class="ic">↗</div><span class="group">Marketing and Sales</span><h3>Digital Marketing</h3><p>Ad campaigns and strategy that turn visitors into customers.</p></div>
+      <div class="cat"><div class="ic">☆</div><span class="group">Marketing and Sales</span><h3>Ready and Custom Templates</h3><p>Buy a ready-made template or order one customized for your brand.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="templates" class="alt">
+  <div class="container">
+    <div class="head"><small>Marketplace</small><h2>Ready and Custom Templates</h2><p>Pick a ready-made template, or ask us to customize it for your brand.</p></div>
+    <div class="filters">
+      <button class="fbtn on" data-f="all">All</button>
+      <button class="fbtn" data-f="logo">Logo</button>
+      <button class="fbtn" data-f="packaging">Packaging</button>
+      <button class="fbtn" data-f="mockup">3D Mockup</button>
+      <button class="fbtn" data-f="social">Social Media</button>
+    </div>
+    <div class="grid" id="tplGrid">
+      <div class="tpl" data-c="logo"><div class="img"><img src="https://picsum.photos/seed/cws1/600/450" alt="Template 1"></div><div class="info"><span class="cat-n">Logo</span><h3>Minimal Logo Pack</h3><div class="row"><span class="price">$15</span><a class="buy" href="https://wa.me/8801XXXXXXXXX?text=I%20want%20to%20buy%20Minimal%20Logo%20Pack" target="_blank">Buy Now</a></div></div></div>
+      <div class="tpl" data-c="packaging"><div class="img"><img src="https://picsum.photos/seed/cws2/600/450" alt="Template 2"></div><div class="info"><span class="cat-n">Packaging</span><h3>Pouch Packaging Template</h3><div class="row"><span class="price">$25</span><a class="buy" href="https://wa.me/8801XXXXXXXXX?text=I%20want%20to%
